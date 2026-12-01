@@ -1,0 +1,12 @@
+# Run Caddy on the same host as the loopback-only Compose service.
+# Set TOMATO_PIMESSAGE_DOMAIN to your own DNS name (no scheme or path).
+# If you changed the Compose HTTP port, set TOMATO_PIMESSAGE_HTTP_PORT here too.
+{$TOMATO_PIMESSAGE_DOMAIN} {
+    @notify path /pi-notify/*
+    handle @notify {
+        reverse_proxy 127.0.0.1:{$TOMATO_PIMESSAGE_HTTP_PORT:3080}
+    }
+    handle {
+        respond "Not found" 404
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "publisher": {
+    "enabled": false,
+    "url": "",
+    "token": "",
+    "computer": "Pi",
+    "summaryLength": 0,
+    "includeLabels": false,
+    "windowsJump": false,
+    "notifyCancelled": false,
+    "mutedProjects": []
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 3000,
+    "databaseName": "notify.db"
+  }
+}

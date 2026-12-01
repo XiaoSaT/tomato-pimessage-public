@@ -1,0 +1,19 @@
+name: tomato-pimessage
+services:
+  notify:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    ports:
+      - "127.0.0.1:${TOMATO_PIMESSAGE_HTTP_PORT:-3080}:3000"
+    volumes:
+      - data:/data
+    tmpfs: ["/tmp:size=16m,mode=1777"]
+    logging:
+      options: {max-size: "5m", max-file: "3"}
+volumes:
+  data:

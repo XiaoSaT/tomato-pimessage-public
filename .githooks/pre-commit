@@ -1,0 +1,6 @@
+#!/bin/sh
+# The staged index, including any force-added files, is the publish boundary.
+if command -v python >/dev/null 2>&1; then
+    exec python -B scripts/audit_release.py --staged
+fi
+exec python3 -B scripts/audit_release.py --staged

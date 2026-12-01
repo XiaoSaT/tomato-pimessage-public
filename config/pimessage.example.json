@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "url": "https://notify.example.com/pi-notify/",
+  "token": "",
+  "computer": "Pi",
+  "summaryLength": 0,
+  "includeLabels": false,
+  "windowsJump": false,
+  "notifyCancelled": false,
+  "mutedProjects": []
+}

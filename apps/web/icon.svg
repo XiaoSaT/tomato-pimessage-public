@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="tile" x2=".92" y2="1">
+      <stop stop-color="#fff6e7"/>
+      <stop offset="1" stop-color="#f5d5ba"/>
+    </linearGradient>
+    <linearGradient id="tomato" x1=".17" y1=".06" x2=".8" y2=".94">
+      <stop stop-color="#f36d4d"/>
+      <stop offset=".56" stop-color="#d94a36"/>
+      <stop offset="1" stop-color="#af2d28"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#tile)" stroke="#d9ac90" stroke-opacity=".8"/>
+  <ellipse cx="32" cy="51.5" rx="17" ry="4.5" fill="#80341e" opacity=".13"/>
+  <path d="M32 20c-12-9-24-1-24 11.7C8 45 18.4 53.5 32 53.5S56 45 56 31.7C56 19 44.1 11 32 20Z" fill="url(#tomato)"/>
+  <path d="M13.6 30.2c.7-4.4 3.5-7.3 7.3-8.2" fill="none" stroke="#ffbea0" stroke-linecap="round" stroke-width="2.4" opacity=".6"/>
+  <path d="M32.1 18.8c-1.6-2-2-5.2-.7-7.6.5-.9 1.2-1.6 2.2-2.1" fill="none" stroke="#315241" stroke-linecap="round" stroke-width="3.4"/>
+  <path d="M32 18.2c-3.3-4-8.1-5.7-13.5-4.7 1.7 3 4.5 5.5 8.8 6.6l-4.8 2.5c3.2 1.6 7.2.6 9.5-1.4 2.6 2.1 6.8 3 10 1.4l-4.7-2.5c3.7-1.2 6.5-3.3 8.2-6.8-5.4-1-10.3.9-13.5 4.9Z" fill="#3e6651"/>
+  <path d="M23.4 25h17.2a5.7 5.7 0 0 1 5.7 5.7v5.6a5.7 5.7 0 0 1-5.7 5.7H29.9l-5.9 4.3v-4.4a5.7 5.7 0 0 1-6.3-5.7v-5.5a5.7 5.7 0 0 1 5.7-5.7Z" fill="#fffaf0"/>
+  <path d="M24.9 33.6h.1m7 0h.1m7 0h.1" fill="none" stroke="#af362c" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

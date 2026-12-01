@@ -1,0 +1,35 @@
+{
+  "name": "tomato-pimessage",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Self-hosted Pi coding-agent notifications for web and Windows with virtual desktop jump",
+  "keywords": ["pi-package", "notifications", "self-hosted"],
+  "type": "module",
+  "files": ["packages/*/src", "packages/*/package.json", "services/*/src", "services/*/package.json", "config/config.default.json", "config/pimessage.example.json", "tsconfig.json"],
+  "pi": { "extensions": ["./packages/pi-extension/src/index.ts"] },
+  "engines": {
+    "node": ">=24.22.1 <25"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node scripts/test.mjs unit",
+    "test:e2e": "npm run build && node scripts/test.mjs e2e",
+    "audit:release": "python -B scripts/audit_release.py",
+    "init:pi": "node scripts/init-pi.mjs",
+    "start": "node dist/services/notify-server/src/app.js",
+    "admin": "node dist/services/notify-server/src/admin.js"
+  },
+  "dependencies": {
+    "@fastify/rate-limit": "11.2.2",
+    "@fastify/websocket": "11.3.7",
+    "fastify": "5.12.8"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/ws": "8.18.2",
+    "typescript": "5.9.3",
+    "ws": "8.23.0"
+  }
+}
